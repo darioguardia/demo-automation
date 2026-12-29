@@ -1,4 +1,4 @@
-# demo-automation
+# DEMO-AUTOMATION-PLAYWRIGHT
 
 Proyecto de práctica de automatización de pruebas con [Playwright](https://playwright.dev/) y TypeScript. Incluye:
 
